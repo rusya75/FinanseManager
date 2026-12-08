@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/transactions.csv
+data/transactions_deleted.csv
+data/transactions.csv.meta.json
+data/transactions.csv.lock
+data/transactions.csv.tmp
+data/backups/
